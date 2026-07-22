@@ -26,6 +26,19 @@ Key areas of focus include:
 * **Documentation & Presentation:** GitHub
 
 ---
+# 🗄️ Dataset & Database Schema
+
+The database consists of **7 interconnected tables** containing over **1.3 million total records**:
+
+| Table Name | Row Count | Primary Details |
+| :--- | :--- | :--- |
+| **`geolocation`** | 1,000,163 | Zip codes, latitude/longitude, and location data |
+| **`order_items`** | 112,650 | Product items per order, pricing, and freight costs |
+| **`payments`** | 103,886 | Payment modes, installment counts, and values |
+| **`customers`** | 99,441 | Customer profiles, city, and state locations |
+| **`orders`** | 99,441 | Order lifecycle timestamps and statuses |
+| **`products`** | 32,951 | Product catalog categories and dimensions |
+| **`sellers`** | 3,095 | Seller locations and seller IDs |
 
 ## 📁 Repository Structure
 
